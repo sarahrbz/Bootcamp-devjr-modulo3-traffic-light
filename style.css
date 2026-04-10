@@ -12,6 +12,10 @@ button{
     cursor: pointer;
 
 }
+button:hover {
+    background-color: #651f71 ;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
 
 .container{
     background-color: #ffebcd;
@@ -25,8 +29,8 @@ button{
 .traffic-light{
     background-color: #000000;
     width: 100px;
-    padding-top: 18px;
-    padding-bottom: 18px;
+    padding-top: 2px;
+    padding-bottom: 2px;
     display: flex;
     flex-direction: column;
     margin: auto;
